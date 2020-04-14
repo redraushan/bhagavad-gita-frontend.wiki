@@ -50,3 +50,10 @@ if (shortCondition()) foo();
 
 ## 3. Semicolons are required
 Every statement must be terminated with a semicolon.
+
+## 4. Local variable declarations
+**4.1 Use const and let** <br />
+Declare all local variables with either `const` or `let`. Use `const` by default, unless a variable needs to be reassigned. The `var` keyword must not be used.
+
+**4.2 One variable per declaration** <br />
+Every local variable declaration declares only one variable: declarations such as `let a = 1, b = 2; `are not used.
