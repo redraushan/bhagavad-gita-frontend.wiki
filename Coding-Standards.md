@@ -369,3 +369,7 @@ Every local variable declaration declares only one variable: declarations such a
        bar
     )
     ```
+## 8. Comparison Operators & Equality
+
+  <a name="comparison--eqeqeq"></a><a name="15.1"></a>
+  - [8.1](#comparison--eqeqeq) Use `===` and `!==` over `==` and `!=`. eslint: [`eqeqeq`](https://eslint.org/docs/rules/eqeqeq.html)
